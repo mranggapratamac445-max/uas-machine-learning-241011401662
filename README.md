@@ -1,6 +1,6 @@
 # UAS Machine Learning: K-Means, PCA, & Q-Learning
 
-- **Nama:** Muhammad Rangga Cellyanda
+- **Nama:** Muhammad Rangga Pratama Cellyanda
 - **NIM:** 241011401662
 - **Kelas:** 05TPLE005 (Reg C)
 
